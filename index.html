@@ -1,0 +1,262 @@
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>REZA GAME HUB</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Segoe UI',Tahoma,sans-serif;
+}
+
+body{
+min-height:100vh;
+padding:40px;
+background:linear-gradient(-45deg,#020617,#0f172a,#1e293b,#334155);
+background-size:400% 400%;
+animation:bgMove 15s ease infinite;
+color:white;
+}
+
+@keyframes bgMove{
+0%{background-position:0% 50%;}
+50%{background-position:100% 50%;}
+100%{background-position:0% 50%;}
+}
+
+h1{
+text-align:center;
+font-size:70px;
+margin-bottom:40px;
+color:#facc15;
+text-shadow:0 0 10px #facc15,0 0 20px #facc15,0 0 40px #facc15;
+}
+
+.gallery{
+max-width:1500px;
+margin:auto;
+display:grid;
+grid-template-columns:repeat(4,1fr);
+gap:25px;
+}
+
+.card{
+height:280px;
+perspective:1200px;
+text-decoration:none;
+}
+
+.inner{
+position:relative;
+width:100%;
+height:100%;
+transform-style:preserve-3d;
+transition:.8s;
+}
+
+.card:hover .inner{
+transform:rotateY(180deg);
+}
+
+.front,
+.back{
+position:absolute;
+width:100%;
+height:100%;
+border-radius:25px;
+overflow:hidden;
+backface-visibility:hidden;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+padding:20px;
+border:1px solid rgba(255,255,255,.1);
+background:rgba(255,255,255,.05);
+backdrop-filter:blur(12px);
+box-shadow:0 10px 30px rgba(0,0,0,.4);
+color:white;
+}
+
+.front{
+font-size:30px;
+font-weight:bold;
+}
+
+.back{
+transform:rotateY(180deg);
+background:linear-gradient(135deg,#111827,#1f2937);
+flex-direction:column;
+}
+
+.back h3{
+margin-bottom:10px;
+font-size:26px;
+}
+
+.back p{
+font-size:15px;
+line-height:1.8;
+}
+
+@media(max-width:1000px){
+.gallery{
+grid-template-columns:repeat(3,1fr);
+}
+}
+
+@media(max-width:700px){
+.gallery{
+grid-template-columns:repeat(2,1fr);
+}
+
+h1{
+font-size:50px;
+}
+}
+
+@media(max-width:500px){
+.gallery{
+grid-template-columns:1fr;
+}
+}
+
+</style>
+</head>
+<body>
+
+<h1>🎮 REZA GAME HUB 🎮</h1>
+
+<div class="gallery">
+
+<a class="card" href="https://reza88r7.github.io/blackjack">
+<div class="inner">
+<div class="front">♠️ Blackjack</div>
+<div class="back">
+<h3>Blackjack</h3>
+<p>به عدد 21 برس و دیلر را شکست بده.</p>
+</div>
+</div>
+</a>
+
+<a class="card" href="https://reza88r7.github.io/tictactoe">
+<div class="inner">
+<div class="front">❌ Tic Tac Toe</div>
+<div class="back">
+<h3>Tic Tac Toe</h3>
+<p>دوز کلاسیک دو نفره.</p>
+</div>
+</div>
+</a>
+
+<a class="card" href="https://reza88r7.github.io/rps">
+<div class="inner">
+<div class="front">✊✋✌️ RPS</div>
+<div class="back">
+<h3>Rock Paper Scissors</h3>
+<p>سنگ، کاغذ، قیچی.</p>
+</div>
+</div>
+</a>
+
+<a class="card" href="https://reza88r7.github.io/memory">
+<div class="inner">
+<div class="front">🃏 Memory</div>
+<div class="back">
+<h3>Memory Match</h3>
+<p>جفت کارت‌ها را پیدا کن.</p>
+</div>
+</div>
+</a>
+
+<a class="card" href="https://reza88r7.github.io/snake">
+<div class="inner">
+<div class="front">🐍 Snake</div>
+<div class="back">
+<h3>Snake</h3>
+<p>مار را بزرگ‌تر کن.</p>
+</div>
+</div>
+</a>
+
+<a class="card" href="https://reza88r7.github.io/2048">
+<div class="inner">
+<div class="front">🔢 2048</div>
+<div class="back">
+<h3>2048</h3>
+<p>اعداد را ترکیب کن.</p>
+</div>
+</div>
+</a>
+
+<a class="card" href="https://reza88r7.github.io/hangman">
+<div class="inner">
+<div class="front">🔤 Hangman</div>
+<div class="back">
+<h3>Hangman</h3>
+<p>کلمه مخفی را حدس بزن.</p>
+</div>
+</div>
+</a>
+
+<a class="card" href="https://reza88r7.github.io/minesweeper">
+<div class="inner">
+<div class="front">💣 Minesweeper</div>
+<div class="back">
+<h3>Minesweeper</h3>
+<p>از مین‌ها دوری کن.</p>
+</div>
+</div>
+</a>
+
+<a class="card" href="https://reza88r7.github.io/mole">
+<div class="inner">
+<div class="front">🐹 Mole</div>
+<div class="back">
+<h3>Whack A Mole</h3>
+<p>به موش‌ها ضربه بزن.</p>
+</div>
+</div>
+</a>
+
+<a class="card" href="https://reza88r7.github.io/reaction">
+<div class="inner">
+<div class="front">⚡ Reaction</div>
+<div class="back">
+<h3>Reaction Test</h3>
+<p>سرعت عکس‌العملت را بسنج.</p>
+</div>
+</div>
+</a>
+
+<a class="card" href="https://reza88r7.github.io/guess">
+<div class="inner">
+<div class="front">🎯 Guess Number</div>
+<div class="back">
+<h3>Guess Number</h3>
+<p>عدد مخفی را پیدا کن.</p>
+</div>
+</div>
+</a>
+
+<a class="card" href="https://reza88r7.github.io/quiz">
+<div class="inner">
+<div class="front">🧠 Quiz</div>
+<div class="back">
+<h3>Quiz Game</h3>
+<p>به سوالات پاسخ بده.</p>
+</div>
+</div>
+</a>
+
+</div>
+
+</body>
+</html>
+
